@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    <linearGradient id="warm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9a2c15"></stop>
+      <stop offset="55%" stop-color="#d54c13"></stop>
+      <stop offset="100%" stop-color="#f58b27"></stop>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#warm)" d="M0 0H1200V200 C1000 223 820 174 600 200 S200 229 0 208Z">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" values="M0 0H1200V200 C1000 223 820 174 600 200 S200 229 0 208Z;
+              M0 0H1200V212 C1000 180 820 229 600 205 S200 180 0 215Z;
+              M0 0H1200V200 C1000 223 820 174 600 200 S200 229 0 208Z"></animate>
+  </path>
+
+  <path fill="#671b13" opacity=".28" d="M0 191 C200 215 420 166 600 191 S1000 215 1200 190 V216 C1000 189 800 231 600 213 S200 190 0 213Z">
+    <animate attributeName="d" dur="14s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" values="M0 191 C200 215 420 166 600 191 S1000 215 1200 190 V216 C1000 189 800 231 600 213 S200 190 0 213Z;
+              M0 209 C200 179 420 212 600 196 S1000 175 1200 204 V218 C1000 239 800 180 600 215 S200 229 0 220Z;
+              M0 191 C200 215 420 166 600 191 S1000 215 1200 190 V216 C1000 189 800 231 600 213 S200 190 0 213Z"></animate>
+  </path>
+
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <text x="600" y="106" font-size="68" font-weight="700" letter-spacing="-2">TorchLinux</text>
+    <text x="600" y="151" font-size="25" font-weight="500">Ignite your desktop.</text>
+  </g>
+</svg>
