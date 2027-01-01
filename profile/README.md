@@ -31,7 +31,7 @@ Linux should feel personal from the moment you install it. We're building a dist
 
 ## Special thanks
 
-Our work builds on the efforts of [Arch Linux](https://archlinux.org/), [KDE](https://kde.org/), [Calamares](https://codeberg.org/Calamares/calamares), [CachyOS](https://cachyos.org/) and [Pers Linux](https://github.com/persos-projects/pers-os). Thank you for the foundations, inspiration and ideas.
+Our work builds on the efforts of [Arch Linux](https://archlinux.org/), [KDE](https://kde.org/), [Calamares](https://codeberg.org/Calamares/calamares), [CachyOS](https://cachyos.org/) Thank you for the foundations, inspiration and ideas.
 
 <div align="center">
 
